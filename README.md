@@ -21,5 +21,4 @@ MATLAB/Simulink, dSPACE DS1104, TI F28069, FPGA (Digilent Eclypse Z7), Altium De
 
 ## Contact
 
-- Portfolio: [hassane-boutouil.netlify.app](https://hassane-boutouil.netlify.app)
 - LinkedIn: [Hassane BOUTOUIL](https://www.linkedin.com/in/hassane-boutouil)
